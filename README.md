@@ -77,13 +77,10 @@ pip install -r requirements.txt
 🚀 Usage
 Run the Streamlit Dashboard Locally
 streamlit run streamlit_app.py
-Then open:
+Then DEMO link open:
 
 https://customersegmentation-a3hs3ewzshnxchaqgx2nf5.streamlit.app/
 Main Deployment Entry Point
-For Streamlit Community Cloud, use:
-
-customer-segmentation-main/customer-segmentation-main/streamlit_app.py
 ## Dashboard Features
 Load sample retail data
 Upload CSV, XLSX, or XLS files
