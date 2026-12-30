@@ -79,7 +79,7 @@ Run the Streamlit Dashboard Locally
 streamlit run streamlit_app.py
 Then open:
 
-http://localhost:8501
+https://customersegmentation-a3hs3ewzshnxchaqgx2nf5.streamlit.app/
 Main Deployment Entry Point
 For Streamlit Community Cloud, use:
 
